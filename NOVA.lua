@@ -1,12 +1,3 @@
-    ["Boat Selector"]=boatsPage,
-    ["Fruit Finder"]=fruitPage,
-    ESP=function() infoPage("ESP",{"No player-tracking overlay or exploit ESP is included.","For a Roblox experience you own, approved debug visualizers can be built in Studio."}) end,
-    Teleport=function() infoPage("TELEPORT",{"No teleport exploit or remote movement is provided.","For your own Roblox game, add approved destinations through Roblox Studio."}) end,
-    Performance=performancePage,
-    Settings=settingsPage,
-    Safety=safetyPage,
-    Session=sessionPage,
-    Help=helpPage
 }
 
 local order={"Home","Character Monitor","Session","Main","Farming","Boss & Lair","Sea Events","Island Finder","Boat Selector","Fruit Finder","ESP","Teleport","Performance","Settings","Safety","Help"}
@@ -53,5 +44,5 @@ local function cleanup()
 end
 closeBtn.Activated:Connect(cleanup)
 showPage("Home")
-notify("NOVA HUB V2.0 ready")
-print("NOVA HUB V2.0 loaded — local utilities only")
+notify("NOVA HUB V2.1 ready")
+print("NOVA HUB V2.1 loaded — local utilities only")
